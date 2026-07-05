@@ -1,0 +1,34 @@
+# Базовый конфиг эксперимента. Копируется/переопределяется под конкретную модель.
+seed: 42
+project: cv-practice
+
+data:
+  name: kitti              # kitti | coco
+  num_classes: 8           # Car, Van, Truck, Pedestrian, Person_sitting, Cyclist, Tram, Misc
+  img_size: 640
+  yolo_yaml: data/processed/kitti/kitti.yaml          # для ultralytics (YOLO)
+  coco_ann: data/processed/kitti/annotations          # instances_{train,val,test}.json
+  images: data/processed/kitti/images
+  splits: {train: train, val: val, test: test}
+
+train:
+  model: yolov8s           # yolov8s | faster_rcnn | ssdlite | retinanet | detr
+  epochs: 100
+  batch: 32                # на Strix Halo памяти хватает и на больше
+  optimizer: SGD           # SGD | Adam | AdamW
+  lr: 0.01
+  weight_decay: 0.0005
+  momentum: 0.937
+  amp: true
+  workers: 8
+  device: 0
+
+eval:
+  metrics: [mAP50, mAP50-95, precision, recall, f1]
+  conf_thres: 0.25
+  iou_thres: 0.5
+
+paths:
+  results: results
+  logs: results/logs
+  plots: results/plots

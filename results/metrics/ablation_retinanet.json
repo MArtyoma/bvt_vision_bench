@@ -1,0 +1,112 @@
+{
+  "model": "retinanet",
+  "epochs": 30,
+  "batch": 8,
+  "resolution": {
+    "fixed_lr": 0.005,
+    "rows": [
+      {
+        "min_size": 500,
+        "max_size": 833,
+        "lr": 0.005,
+        "img_size": 500,
+        "mAP50": 0.8347,
+        "mAP50-95": 0.5512,
+        "mAP_small": 0.4311,
+        "mAP_medium": 0.5749,
+        "mAP_large": 0.6123,
+        "precision": 0.6024,
+        "recall": 0.8595,
+        "f1": 0.7084,
+        "train_time_min": 77.5,
+        "params_M": 32.31
+      },
+      {
+        "min_size": 650,
+        "max_size": 1083,
+        "lr": 0.005,
+        "img_size": 650,
+        "mAP50": 0.8607,
+        "mAP50-95": 0.5924,
+        "mAP_small": 0.4877,
+        "mAP_medium": 0.6163,
+        "mAP_large": 0.6387,
+        "precision": 0.6473,
+        "recall": 0.8861,
+        "f1": 0.7481,
+        "train_time_min": 127.4,
+        "params_M": 32.31
+      },
+      {
+        "min_size": 800,
+        "max_size": 1333,
+        "lr": 0.005,
+        "img_size": 800,
+        "mAP50": 0.8749,
+        "mAP50-95": 0.6126,
+        "mAP_small": 0.5867,
+        "mAP_medium": 0.6291,
+        "mAP_large": 0.6285,
+        "precision": 0.6492,
+        "recall": 0.8887,
+        "f1": 0.7503,
+        "train_time_min": 182.4,
+        "params_M": 32.31
+      }
+    ]
+  },
+  "lr": {
+    "fixed_min_size": 800,
+    "fixed_max_size": 1333,
+    "rows": [
+      {
+        "min_size": 800,
+        "max_size": 1333,
+        "lr": 0.02,
+        "img_size": 800,
+        "mAP50": 0.8532,
+        "mAP50-95": 0.5758,
+        "mAP_small": 0.5677,
+        "mAP_medium": 0.5994,
+        "mAP_large": 0.5846,
+        "precision": 0.631,
+        "recall": 0.8687,
+        "f1": 0.731,
+        "train_time_min": 182.6,
+        "params_M": 32.31
+      },
+      {
+        "min_size": 800,
+        "max_size": 1333,
+        "lr": 0.005,
+        "img_size": 800,
+        "mAP50": 0.8749,
+        "mAP50-95": 0.6126,
+        "mAP_small": 0.5867,
+        "mAP_medium": 0.6291,
+        "mAP_large": 0.6285,
+        "precision": 0.6492,
+        "recall": 0.8887,
+        "f1": 0.7503,
+        "train_time_min": 182.4,
+        "params_M": 32.31
+      },
+      {
+        "min_size": 800,
+        "max_size": 1333,
+        "lr": 0.00125,
+        "img_size": 800,
+        "mAP50": 0.8265,
+        "mAP50-95": 0.5709,
+        "mAP_small": 0.5418,
+        "mAP_medium": 0.5842,
+        "mAP_large": 0.6052,
+        "precision": 0.5456,
+        "recall": 0.8765,
+        "f1": 0.6726,
+        "train_time_min": 177.7,
+        "params_M": 32.31
+      }
+    ]
+  }
+}

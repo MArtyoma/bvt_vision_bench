@@ -1,0 +1,25 @@
+# Детекция
+ultralytics>=8.3.0          # YOLOv5/v8/v11
+transformers>=4.44          # DETR (Transformer-based)
+timm>=1.0.0                 # бэкбоны для DETR/ViT
+
+# Данные / аугментации
+pycocotools>=2.0.7
+albumentations>=1.4.0
+
+# Метрики
+torchmetrics>=1.4.0
+
+# Анализ / графики
+pandas>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+
+# Утилиты
+pyyaml>=6.0
+tqdm>=4.66
+
+# Ноутбуки (headless-выполнение notebooks/exploration.ipynb)
+nbconvert>=7.16
+ipykernel>=6.29

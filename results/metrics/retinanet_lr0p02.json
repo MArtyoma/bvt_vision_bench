@@ -1,0 +1,74 @@
+{
+  "model": "retinanet",
+  "tag": "retinanet_lr0p02",
+  "framework": "torchvision",
+  "pretrained": "COCO",
+  "epochs": 30,
+  "img_size": 800,
+  "min_size": 800,
+  "max_size": 1333,
+  "batch": 8,
+  "params_M": 32.31,
+  "train_time_s": 10953.7,
+  "train_time_min": 182.6,
+  "metrics": {
+    "mAP50": 0.8532,
+    "mAP50-95": 0.5758,
+    "precision": 0.631,
+    "recall": 0.8687,
+    "f1": 0.731,
+    "mAP_small": 0.5677,
+    "mAP_medium": 0.5994,
+    "mAP_large": 0.5846
+  },
+  "per_class": {
+    "Car": {
+      "mAP50": 0.9548,
+      "mAP50-95": 0.7304,
+      "precision": 0.7841,
+      "recall": 0.9515
+    },
+    "Van": {
+      "mAP50": 0.9094,
+      "mAP50-95": 0.709,
+      "precision": 0.6244,
+      "recall": 0.9235
+    },
+    "Truck": {
+      "mAP50": 0.9388,
+      "mAP50-95": 0.757,
+      "precision": 0.75,
+      "recall": 0.94
+    },
+    "Pedestrian": {
+      "mAP50": 0.7836,
+      "mAP50-95": 0.4026,
+      "precision": 0.6315,
+      "recall": 0.7842
+    },
+    "Person_sitting": {
+      "mAP50": 0.6266,
+      "mAP50-95": 0.219,
+      "precision": 0.4186,
+      "recall": 0.72
+    },
+    "Cyclist": {
+      "mAP50": 0.851,
+      "mAP50-95": 0.5432,
+      "precision": 0.625,
+      "recall": 0.8607
+    },
+    "Tram": {
+      "mAP50": 0.9198,
+      "mAP50-95": 0.6709,
+      "precision": 0.6514,
+      "recall": 0.9467
+    },
+    "Misc": {
+      "mAP50": 0.8416,
+      "mAP50-95": 0.5743,
+      "precision": 0.5628,
+      "recall": 0.8235
+    }
+  }
+}

@@ -1,0 +1,659 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+preprocessor_config.json:   0%|                                                                                                                                                                    | 0.00/290 [00:00<?, ?B/s]preprocessor_config.json: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 290/290 [00:00<00:00, 771kB/s]
+config.json:   0%|                                                                                                                                                                               | 0.00/4.59k [00:00<?, ?B/s]config.json: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4.59k/4.59k [00:00<00:00, 1.17MB/s]
+[transformers] You passed `num_labels=8` which is incompatible to the `id2label` map of length `91`.
+model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:00<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:00<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:00<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:01<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:01<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:01<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:01<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:01<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:01<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:01<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:01<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:01<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:01<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:02<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:02<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:02<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:02<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:02<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:02<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:02<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:02<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:02<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:02<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:03<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:03<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:03<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:03<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:03<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:03<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:03<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:03<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:03<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:03<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:04<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:04<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:04<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:04<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:04<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:04<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:04<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:04<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:04<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:04<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:05<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:05<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:05<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:05<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:05<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:05<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:05<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:05<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:05<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:05<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:06<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:06<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:06<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:06<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:06<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:06<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:06<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:06<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:06<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:06<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:07<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:07<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:07<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:07<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:07<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:07<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:07<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:07<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:07<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:07<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:08<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:08<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:08<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:08<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:08<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:08<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:08<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:08<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:08<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:08<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:09<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:09<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:09<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:09<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:09<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:09<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:09<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:09<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:09<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:09<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:10<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:10<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:10<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:10<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:10<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:10<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:10<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:10<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:10<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:10<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:11<?, ?B/s]model.safetensors:   0%|                                                                                                                                                                          | 0.00/167M [00:11<?, ?B/s]model.safetensors:  10%|████████████████▏                                                                                                                                                 | 16.7M/167M [00:11<00:00, 167MB/s]model.safetensors:  28%|█████████████████████████████████████████████                                                                                                                    | 46.6M/167M [00:19<00:22, 5.28MB/s]model.safetensors:  30%|█████████████████████████████████████████████████                                                                                                                | 50.8M/167M [00:25<00:42, 2.75MB/s]model.safetensors: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 167M/167M [00:29<00:00, 11.8MB/s]model.safetensors: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 167M/167M [00:29<00:00, 5.74MB/s]
+/opt/venv/lib/python3.12/site-packages/apex/transformer/functional/fused_rope.py:54: UserWarning: Using the native apex kernel for RoPE.
+  warnings.warn("Using the native apex kernel for RoPE.", UserWarning)
+Loading weights:   0%|                                                                                                                                                                               | 0/530 [00:00<?, ?it/s]Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 530/530 [00:00<00:00, 17719.77it/s]
+[transformers] [1mDetrForObjectDetection LOAD REPORT[0m from: facebook/detr-resnet-50
+Key                                                            | Status     | Details                                                                                
+---------------------------------------------------------------+------------+----------------------------------------------------------------------------------------
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | [38;5;208mUNEXPECTED[0m |                                                                                        
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | [38;5;208mUNEXPECTED[0m |                                                                                        
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | [38;5;208mUNEXPECTED[0m |                                                                                        
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | [38;5;208mUNEXPECTED[0m |                                                                                        
+class_labels_classifier.weight                                 | [33mMISMATCH[0m   | Reinit due to size mismatch - ckpt: torch.Size([92, 256]) vs model:torch.Size([9, 256])
+class_labels_classifier.bias                                   | [33mMISMATCH[0m   | Reinit due to size mismatch - ckpt: torch.Size([92]) vs model:torch.Size([9])          
+
+Notes:
+- [38;5;208mUNEXPECTED:[0m	[3mcan be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+- [33mMISMATCH:[0m	[3mckpt weights were loaded, but they did not match the original empty weight shapes.[0m
+== Fine-tune DETR (facebook/detr-resnet-50) из COCO-весов на KITTI ==
+epochs=40 batch=4 lr=0.0001 params=41.50M
+/opt/venv/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:92: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:320.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+/opt/venv/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py:92: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:377.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+  эпоха  1 [   0/1309] loss=3.550
+  эпоха  1 [ 100/1309] loss=1.305
+  эпоха  1 [ 200/1309] loss=1.595
+  эпоха  1 [ 300/1309] loss=1.076
+  эпоха  1 [ 400/1309] loss=1.416
+  эпоха  1 [ 500/1309] loss=1.751
+  эпоха  1 [ 600/1309] loss=1.152
+  эпоха  1 [ 700/1309] loss=1.177
+  эпоха  1 [ 800/1309] loss=0.984
+  эпоха  1 [ 900/1309] loss=1.062
+  эпоха  1 [1000/1309] loss=1.428
+  эпоха  1 [1100/1309] loss=1.105
+  эпоха  1 [1200/1309] loss=1.182
+  эпоха  1 [1300/1309] loss=1.685
+эпоха  1: train_loss=1.3737
+  эпоха  2 [   0/1309] loss=0.850
+  эпоха  2 [ 100/1309] loss=1.342
+  эпоха  2 [ 200/1309] loss=1.189
+  эпоха  2 [ 300/1309] loss=0.984
+  эпоха  2 [ 400/1309] loss=0.915
+  эпоха  2 [ 500/1309] loss=0.882
+  эпоха  2 [ 600/1309] loss=1.194
+  эпоха  2 [ 700/1309] loss=0.730
+  эпоха  2 [ 800/1309] loss=1.233
+  эпоха  2 [ 900/1309] loss=0.926
+  эпоха  2 [1000/1309] loss=0.832
+  эпоха  2 [1100/1309] loss=1.034
+  эпоха  2 [1200/1309] loss=1.155
+  эпоха  2 [1300/1309] loss=1.432
+эпоха  2: train_loss=1.1504
+  эпоха  3 [   0/1309] loss=1.005
+  эпоха  3 [ 100/1309] loss=1.306
+  эпоха  3 [ 200/1309] loss=0.887
+  эпоха  3 [ 300/1309] loss=1.203
+  эпоха  3 [ 400/1309] loss=0.726
+  эпоха  3 [ 500/1309] loss=1.002
+  эпоха  3 [ 600/1309] loss=0.957
+  эпоха  3 [ 700/1309] loss=1.223
+  эпоха  3 [ 800/1309] loss=0.697
+  эпоха  3 [ 900/1309] loss=0.966
+  эпоха  3 [1000/1309] loss=1.403
+  эпоха  3 [1100/1309] loss=1.013
+  эпоха  3 [1200/1309] loss=1.001
+  эпоха  3 [1300/1309] loss=0.983
+эпоха  3: train_loss=1.0886
+  эпоха  4 [   0/1309] loss=0.823
+  эпоха  4 [ 100/1309] loss=1.031
+  эпоха  4 [ 200/1309] loss=0.988
+  эпоха  4 [ 300/1309] loss=0.776
+  эпоха  4 [ 400/1309] loss=1.290
+  эпоха  4 [ 500/1309] loss=1.294
+  эпоха  4 [ 600/1309] loss=1.235
+  эпоха  4 [ 700/1309] loss=0.846
+  эпоха  4 [ 800/1309] loss=0.724
+  эпоха  4 [ 900/1309] loss=1.137
+  эпоха  4 [1000/1309] loss=1.358
+  эпоха  4 [1100/1309] loss=0.951
+  эпоха  4 [1200/1309] loss=0.992
+  эпоха  4 [1300/1309] loss=1.042
+эпоха  4: train_loss=1.0287
+  эпоха  5 [   0/1309] loss=1.061
+  эпоха  5 [ 100/1309] loss=0.733
+  эпоха  5 [ 200/1309] loss=1.021
+  эпоха  5 [ 300/1309] loss=0.850
+  эпоха  5 [ 400/1309] loss=1.205
+  эпоха  5 [ 500/1309] loss=1.070
+  эпоха  5 [ 600/1309] loss=1.353
+  эпоха  5 [ 700/1309] loss=1.339
+  эпоха  5 [ 800/1309] loss=1.451
+  эпоха  5 [ 900/1309] loss=0.902
+  эпоха  5 [1000/1309] loss=1.034
+  эпоха  5 [1100/1309] loss=1.159
+  эпоха  5 [1200/1309] loss=1.132
+  эпоха  5 [1300/1309] loss=1.051
+эпоха  5: train_loss=1.0197
+  val: mAP@50=0.4591 mAP@50-95=0.2198
+  * новый лучший (val mAP@50-95=0.2198)
+  эпоха  6 [   0/1309] loss=0.857
+  эпоха  6 [ 100/1309] loss=1.074
+  эпоха  6 [ 200/1309] loss=0.846
+  эпоха  6 [ 300/1309] loss=0.936
+  эпоха  6 [ 400/1309] loss=0.446
+  эпоха  6 [ 500/1309] loss=0.761
+  эпоха  6 [ 600/1309] loss=0.800
+  эпоха  6 [ 700/1309] loss=0.756
+  эпоха  6 [ 800/1309] loss=0.818
+  эпоха  6 [ 900/1309] loss=0.936
+  эпоха  6 [1000/1309] loss=1.218
+  эпоха  6 [1100/1309] loss=1.399
+  эпоха  6 [1200/1309] loss=0.961
+  эпоха  6 [1300/1309] loss=1.365
+эпоха  6: train_loss=0.9777
+  эпоха  7 [   0/1309] loss=1.296
+  эпоха  7 [ 100/1309] loss=0.901
+  эпоха  7 [ 200/1309] loss=0.864
+  эпоха  7 [ 300/1309] loss=1.308
+  эпоха  7 [ 400/1309] loss=0.725
+  эпоха  7 [ 500/1309] loss=0.813
+  эпоха  7 [ 600/1309] loss=0.914
+  эпоха  7 [ 700/1309] loss=0.958
+  эпоха  7 [ 800/1309] loss=0.735
+  эпоха  7 [ 900/1309] loss=0.944
+  эпоха  7 [1000/1309] loss=1.092
+  эпоха  7 [1100/1309] loss=0.900
+  эпоха  7 [1200/1309] loss=1.038
+  эпоха  7 [1300/1309] loss=0.722
+эпоха  7: train_loss=0.9483
+  эпоха  8 [   0/1309] loss=0.844
+  эпоха  8 [ 100/1309] loss=0.962
+  эпоха  8 [ 200/1309] loss=0.731
+  эпоха  8 [ 300/1309] loss=0.855
+  эпоха  8 [ 400/1309] loss=0.759
+  эпоха  8 [ 500/1309] loss=0.553
+  эпоха  8 [ 600/1309] loss=0.888
+  эпоха  8 [ 700/1309] loss=0.718
+  эпоха  8 [ 800/1309] loss=0.954
+  эпоха  8 [ 900/1309] loss=0.852
+  эпоха  8 [1000/1309] loss=1.046
+  эпоха  8 [1100/1309] loss=0.852
+  эпоха  8 [1200/1309] loss=0.638
+  эпоха  8 [1300/1309] loss=0.665
+эпоха  8: train_loss=0.9325
+  эпоха  9 [   0/1309] loss=0.885
+  эпоха  9 [ 100/1309] loss=0.986
+  эпоха  9 [ 200/1309] loss=0.889
+  эпоха  9 [ 300/1309] loss=0.719
+  эпоха  9 [ 400/1309] loss=0.789
+  эпоха  9 [ 500/1309] loss=1.273
+  эпоха  9 [ 600/1309] loss=0.811
+  эпоха  9 [ 700/1309] loss=1.013
+  эпоха  9 [ 800/1309] loss=0.752
+  эпоха  9 [ 900/1309] loss=0.992
+  эпоха  9 [1000/1309] loss=0.690
+  эпоха  9 [1100/1309] loss=0.467
+  эпоха  9 [1200/1309] loss=0.701
+  эпоха  9 [1300/1309] loss=0.987
+эпоха  9: train_loss=0.8907
+  эпоха 10 [   0/1309] loss=0.773
+  эпоха 10 [ 100/1309] loss=0.774
+  эпоха 10 [ 200/1309] loss=1.334
+  эпоха 10 [ 300/1309] loss=1.019
+  эпоха 10 [ 400/1309] loss=0.843
+  эпоха 10 [ 500/1309] loss=0.854
+  эпоха 10 [ 600/1309] loss=0.948
+  эпоха 10 [ 700/1309] loss=0.731
+  эпоха 10 [ 800/1309] loss=0.945
+  эпоха 10 [ 900/1309] loss=0.928
+  эпоха 10 [1000/1309] loss=0.820
+  эпоха 10 [1100/1309] loss=1.072
+  эпоха 10 [1200/1309] loss=1.287
+  эпоха 10 [1300/1309] loss=0.921
+эпоха 10: train_loss=0.8969
+  val: mAP@50=0.5845 mAP@50-95=0.2780
+  * новый лучший (val mAP@50-95=0.2780)
+  эпоха 11 [   0/1309] loss=1.117
+  эпоха 11 [ 100/1309] loss=0.754
+  эпоха 11 [ 200/1309] loss=1.042
+  эпоха 11 [ 300/1309] loss=1.046
+  эпоха 11 [ 400/1309] loss=0.936
+  эпоха 11 [ 500/1309] loss=1.190
+  эпоха 11 [ 600/1309] loss=0.888
+  эпоха 11 [ 700/1309] loss=0.887
+  эпоха 11 [ 800/1309] loss=1.130
+  эпоха 11 [ 900/1309] loss=0.761
+  эпоха 11 [1000/1309] loss=0.876
+  эпоха 11 [1100/1309] loss=0.767
+  эпоха 11 [1200/1309] loss=1.136
+  эпоха 11 [1300/1309] loss=0.970
+эпоха 11: train_loss=0.9056
+  эпоха 12 [   0/1309] loss=0.833
+  эпоха 12 [ 100/1309] loss=0.819
+  эпоха 12 [ 200/1309] loss=0.869
+  эпоха 12 [ 300/1309] loss=0.881
+  эпоха 12 [ 400/1309] loss=1.039
+  эпоха 12 [ 500/1309] loss=0.806
+  эпоха 12 [ 600/1309] loss=0.857
+  эпоха 12 [ 700/1309] loss=1.128
+  эпоха 12 [ 800/1309] loss=0.922
+  эпоха 12 [ 900/1309] loss=0.810
+  эпоха 12 [1000/1309] loss=1.051
+  эпоха 12 [1100/1309] loss=0.775
+  эпоха 12 [1200/1309] loss=0.725
+  эпоха 12 [1300/1309] loss=0.770
+эпоха 12: train_loss=0.8838
+  эпоха 13 [   0/1309] loss=1.008
+  эпоха 13 [ 100/1309] loss=0.907
+  эпоха 13 [ 200/1309] loss=0.895
+  эпоха 13 [ 300/1309] loss=0.880
+  эпоха 13 [ 400/1309] loss=0.747
+  эпоха 13 [ 500/1309] loss=0.626
+  эпоха 13 [ 600/1309] loss=0.634
+  эпоха 13 [ 700/1309] loss=1.111
+  эпоха 13 [ 800/1309] loss=0.772
+  эпоха 13 [ 900/1309] loss=0.884
+  эпоха 13 [1000/1309] loss=0.835
+  эпоха 13 [1100/1309] loss=1.072
+  эпоха 13 [1200/1309] loss=0.733
+  эпоха 13 [1300/1309] loss=1.109
+эпоха 13: train_loss=0.8529
+  эпоха 14 [   0/1309] loss=0.842
+  эпоха 14 [ 100/1309] loss=0.986
+  эпоха 14 [ 200/1309] loss=0.933
+  эпоха 14 [ 300/1309] loss=0.778
+  эпоха 14 [ 400/1309] loss=0.705
+  эпоха 14 [ 500/1309] loss=1.137
+  эпоха 14 [ 600/1309] loss=0.783
+  эпоха 14 [ 700/1309] loss=0.967
+  эпоха 14 [ 800/1309] loss=1.305
+  эпоха 14 [ 900/1309] loss=0.880
+  эпоха 14 [1000/1309] loss=0.973
+  эпоха 14 [1100/1309] loss=0.871
+  эпоха 14 [1200/1309] loss=0.731
+  эпоха 14 [1300/1309] loss=0.839
+эпоха 14: train_loss=0.8479
+  эпоха 15 [   0/1309] loss=0.902
+  эпоха 15 [ 100/1309] loss=0.707
+  эпоха 15 [ 200/1309] loss=0.971
+  эпоха 15 [ 300/1309] loss=0.578
+  эпоха 15 [ 400/1309] loss=0.797
+  эпоха 15 [ 500/1309] loss=1.204
+  эпоха 15 [ 600/1309] loss=0.832
+  эпоха 15 [ 700/1309] loss=0.773
+  эпоха 15 [ 800/1309] loss=0.896
+  эпоха 15 [ 900/1309] loss=0.877
+  эпоха 15 [1000/1309] loss=0.743
+  эпоха 15 [1100/1309] loss=1.325
+  эпоха 15 [1200/1309] loss=0.993
+  эпоха 15 [1300/1309] loss=0.831
+эпоха 15: train_loss=0.8437
+  val: mAP@50=0.6148 mAP@50-95=0.2924
+  * новый лучший (val mAP@50-95=0.2924)
+  эпоха 16 [   0/1309] loss=0.918
+  эпоха 16 [ 100/1309] loss=1.034
+  эпоха 16 [ 200/1309] loss=0.841
+  эпоха 16 [ 300/1309] loss=0.727
+  эпоха 16 [ 400/1309] loss=1.082
+  эпоха 16 [ 500/1309] loss=0.802
+  эпоха 16 [ 600/1309] loss=0.705
+  эпоха 16 [ 700/1309] loss=0.957
+  эпоха 16 [ 800/1309] loss=0.711
+  эпоха 16 [ 900/1309] loss=1.022
+  эпоха 16 [1000/1309] loss=1.165
+  эпоха 16 [1100/1309] loss=0.694
+  эпоха 16 [1200/1309] loss=0.992
+  эпоха 16 [1300/1309] loss=0.516
+эпоха 16: train_loss=0.8295
+  эпоха 17 [   0/1309] loss=0.541
+  эпоха 17 [ 100/1309] loss=0.736
+  эпоха 17 [ 200/1309] loss=1.029
+  эпоха 17 [ 300/1309] loss=0.763
+  эпоха 17 [ 400/1309] loss=0.839
+  эпоха 17 [ 500/1309] loss=0.954
+  эпоха 17 [ 600/1309] loss=0.807
+  эпоха 17 [ 700/1309] loss=0.832
+  эпоха 17 [ 800/1309] loss=0.841
+  эпоха 17 [ 900/1309] loss=0.870
+  эпоха 17 [1000/1309] loss=1.023
+  эпоха 17 [1100/1309] loss=1.072
+  эпоха 17 [1200/1309] loss=0.982
+  эпоха 17 [1300/1309] loss=1.079
+эпоха 17: train_loss=0.8085
+  эпоха 18 [   0/1309] loss=0.738
+  эпоха 18 [ 100/1309] loss=0.638
+  эпоха 18 [ 200/1309] loss=0.816
+  эпоха 18 [ 300/1309] loss=0.805
+  эпоха 18 [ 400/1309] loss=0.770
+  эпоха 18 [ 500/1309] loss=0.630
+  эпоха 18 [ 600/1309] loss=0.790
+  эпоха 18 [ 700/1309] loss=0.530
+  эпоха 18 [ 800/1309] loss=0.729
+  эпоха 18 [ 900/1309] loss=0.924
+  эпоха 18 [1000/1309] loss=0.889
+  эпоха 18 [1100/1309] loss=0.980
+  эпоха 18 [1200/1309] loss=0.832
+  эпоха 18 [1300/1309] loss=0.774
+эпоха 18: train_loss=0.8069
+  эпоха 19 [   0/1309] loss=0.706
+  эпоха 19 [ 100/1309] loss=0.892
+  эпоха 19 [ 200/1309] loss=0.713
+  эпоха 19 [ 300/1309] loss=0.801
+  эпоха 19 [ 400/1309] loss=0.731
+  эпоха 19 [ 500/1309] loss=0.937
+  эпоха 19 [ 600/1309] loss=0.899
+  эпоха 19 [ 700/1309] loss=0.717
+  эпоха 19 [ 800/1309] loss=0.986
+  эпоха 19 [ 900/1309] loss=0.646
+  эпоха 19 [1000/1309] loss=0.775
+  эпоха 19 [1100/1309] loss=0.989
+  эпоха 19 [1200/1309] loss=0.661
+  эпоха 19 [1300/1309] loss=0.718
+эпоха 19: train_loss=0.8096
+  эпоха 20 [   0/1309] loss=0.575
+  эпоха 20 [ 100/1309] loss=1.053
+  эпоха 20 [ 200/1309] loss=1.101
+  эпоха 20 [ 300/1309] loss=0.935
+  эпоха 20 [ 400/1309] loss=0.862
+  эпоха 20 [ 500/1309] loss=0.909
+  эпоха 20 [ 600/1309] loss=0.943
+  эпоха 20 [ 700/1309] loss=0.699
+  эпоха 20 [ 800/1309] loss=0.668
+  эпоха 20 [ 900/1309] loss=0.962
+  эпоха 20 [1000/1309] loss=0.785
+  эпоха 20 [1100/1309] loss=0.814
+  эпоха 20 [1200/1309] loss=0.997
+  эпоха 20 [1300/1309] loss=0.764
+эпоха 20: train_loss=0.8210
+  val: mAP@50=0.6289 mAP@50-95=0.3204
+  * новый лучший (val mAP@50-95=0.3204)
+  эпоха 21 [   0/1309] loss=0.903
+  эпоха 21 [ 100/1309] loss=1.553
+  эпоха 21 [ 200/1309] loss=0.938
+  эпоха 21 [ 300/1309] loss=0.758
+  эпоха 21 [ 400/1309] loss=0.702
+  эпоха 21 [ 500/1309] loss=0.768
+  эпоха 21 [ 600/1309] loss=0.555
+  эпоха 21 [ 700/1309] loss=0.725
+  эпоха 21 [ 800/1309] loss=0.784
+  эпоха 21 [ 900/1309] loss=0.714
+  эпоха 21 [1000/1309] loss=0.934
+  эпоха 21 [1100/1309] loss=0.755
+  эпоха 21 [1200/1309] loss=1.141
+  эпоха 21 [1300/1309] loss=1.057
+эпоха 21: train_loss=0.8025
+  эпоха 22 [   0/1309] loss=1.214
+  эпоха 22 [ 100/1309] loss=0.578
+  эпоха 22 [ 200/1309] loss=0.851
+  эпоха 22 [ 300/1309] loss=0.761
+  эпоха 22 [ 400/1309] loss=0.712
+  эпоха 22 [ 500/1309] loss=0.909
+  эпоха 22 [ 600/1309] loss=0.992
+  эпоха 22 [ 700/1309] loss=0.786
+  эпоха 22 [ 800/1309] loss=0.738
+  эпоха 22 [ 900/1309] loss=0.971
+  эпоха 22 [1000/1309] loss=0.803
+  эпоха 22 [1100/1309] loss=0.664
+  эпоха 22 [1200/1309] loss=0.796
+  эпоха 22 [1300/1309] loss=1.032
+эпоха 22: train_loss=0.7975
+  эпоха 23 [   0/1309] loss=0.695
+  эпоха 23 [ 100/1309] loss=0.855
+  эпоха 23 [ 200/1309] loss=0.855
+  эпоха 23 [ 300/1309] loss=0.553
+  эпоха 23 [ 400/1309] loss=0.409
+  эпоха 23 [ 500/1309] loss=0.801
+  эпоха 23 [ 600/1309] loss=0.515
+  эпоха 23 [ 700/1309] loss=0.718
+  эпоха 23 [ 800/1309] loss=0.869
+  эпоха 23 [ 900/1309] loss=0.647
+  эпоха 23 [1000/1309] loss=0.799
+  эпоха 23 [1100/1309] loss=0.529
+  эпоха 23 [1200/1309] loss=0.545
+  эпоха 23 [1300/1309] loss=0.763
+эпоха 23: train_loss=0.7736
+  эпоха 24 [   0/1309] loss=1.078
+  эпоха 24 [ 100/1309] loss=0.749
+  эпоха 24 [ 200/1309] loss=0.869
+  эпоха 24 [ 300/1309] loss=0.892
+  эпоха 24 [ 400/1309] loss=0.878
+  эпоха 24 [ 500/1309] loss=0.829
+  эпоха 24 [ 600/1309] loss=0.817
+  эпоха 24 [ 700/1309] loss=0.849
+  эпоха 24 [ 800/1309] loss=0.615
+  эпоха 24 [ 900/1309] loss=0.809
+  эпоха 24 [1000/1309] loss=0.721
+  эпоха 24 [1100/1309] loss=0.643
+  эпоха 24 [1200/1309] loss=0.648
+  эпоха 24 [1300/1309] loss=0.703
+эпоха 24: train_loss=0.7790
+  эпоха 25 [   0/1309] loss=0.651
+  эпоха 25 [ 100/1309] loss=0.921
+  эпоха 25 [ 200/1309] loss=0.625
+  эпоха 25 [ 300/1309] loss=0.917
+  эпоха 25 [ 400/1309] loss=1.027
+  эпоха 25 [ 500/1309] loss=0.670
+  эпоха 25 [ 600/1309] loss=0.932
+  эпоха 25 [ 700/1309] loss=0.956
+  эпоха 25 [ 800/1309] loss=0.947
+  эпоха 25 [ 900/1309] loss=0.894
+  эпоха 25 [1000/1309] loss=0.832
+  эпоха 25 [1100/1309] loss=0.976
+  эпоха 25 [1200/1309] loss=0.901
+  эпоха 25 [1300/1309] loss=0.606
+эпоха 25: train_loss=0.7725
+  val: mAP@50=0.6523 mAP@50-95=0.3333
+  * новый лучший (val mAP@50-95=0.3333)
+  эпоха 26 [   0/1309] loss=0.788
+  эпоха 26 [ 100/1309] loss=0.705
+  эпоха 26 [ 200/1309] loss=0.657
+  эпоха 26 [ 300/1309] loss=0.708
+  эпоха 26 [ 400/1309] loss=0.937
+  эпоха 26 [ 500/1309] loss=0.608
+  эпоха 26 [ 600/1309] loss=0.689
+  эпоха 26 [ 700/1309] loss=0.845
+  эпоха 26 [ 800/1309] loss=0.816
+  эпоха 26 [ 900/1309] loss=0.674
+  эпоха 26 [1000/1309] loss=0.786
+  эпоха 26 [1100/1309] loss=0.509
+  эпоха 26 [1200/1309] loss=0.614
+  эпоха 26 [1300/1309] loss=1.174
+эпоха 26: train_loss=0.7724
+  эпоха 27 [   0/1309] loss=0.755
+  эпоха 27 [ 100/1309] loss=0.907
+  эпоха 27 [ 200/1309] loss=0.607
+  эпоха 27 [ 300/1309] loss=0.670
+  эпоха 27 [ 400/1309] loss=0.798
+  эпоха 27 [ 500/1309] loss=0.545
+  эпоха 27 [ 600/1309] loss=0.706
+  эпоха 27 [ 700/1309] loss=0.778
+  эпоха 27 [ 800/1309] loss=0.820
+  эпоха 27 [ 900/1309] loss=0.807
+  эпоха 27 [1000/1309] loss=0.830
+  эпоха 27 [1100/1309] loss=0.871
+  эпоха 27 [1200/1309] loss=0.901
+  эпоха 27 [1300/1309] loss=0.843
+эпоха 27: train_loss=0.7580
+  эпоха 28 [   0/1309] loss=0.885
+  эпоха 28 [ 100/1309] loss=0.822
+  эпоха 28 [ 200/1309] loss=0.903
+  эпоха 28 [ 300/1309] loss=0.661
+  эпоха 28 [ 400/1309] loss=1.027
+  эпоха 28 [ 500/1309] loss=0.610
+  эпоха 28 [ 600/1309] loss=0.897
+  эпоха 28 [ 700/1309] loss=1.076
+  эпоха 28 [ 800/1309] loss=0.912
+  эпоха 28 [ 900/1309] loss=0.600
+  эпоха 28 [1000/1309] loss=0.971
+  эпоха 28 [1100/1309] loss=0.909
+  эпоха 28 [1200/1309] loss=1.168
+  эпоха 28 [1300/1309] loss=0.552
+эпоха 28: train_loss=0.7804
+  эпоха 29 [   0/1309] loss=0.883
+  эпоха 29 [ 100/1309] loss=0.681
+  эпоха 29 [ 200/1309] loss=0.771
+  эпоха 29 [ 300/1309] loss=1.135
+  эпоха 29 [ 400/1309] loss=1.112
+  эпоха 29 [ 500/1309] loss=0.786
+  эпоха 29 [ 600/1309] loss=0.869
+  эпоха 29 [ 700/1309] loss=0.702
+  эпоха 29 [ 800/1309] loss=0.744
+  эпоха 29 [ 900/1309] loss=0.878
+  эпоха 29 [1000/1309] loss=0.510
+  эпоха 29 [1100/1309] loss=0.497
+  эпоха 29 [1200/1309] loss=1.030
+  эпоха 29 [1300/1309] loss=1.087
+эпоха 29: train_loss=0.8454
+  эпоха 30 [   0/1309] loss=0.787
+  эпоха 30 [ 100/1309] loss=0.744
+  эпоха 30 [ 200/1309] loss=0.849
+  эпоха 30 [ 300/1309] loss=0.880
+  эпоха 30 [ 400/1309] loss=0.726
+  эпоха 30 [ 500/1309] loss=0.854
+  эпоха 30 [ 600/1309] loss=0.730
+  эпоха 30 [ 700/1309] loss=0.755
+  эпоха 30 [ 800/1309] loss=0.686
+  эпоха 30 [ 900/1309] loss=0.573
+  эпоха 30 [1000/1309] loss=0.733
+  эпоха 30 [1100/1309] loss=0.706
+  эпоха 30 [1200/1309] loss=0.754
+  эпоха 30 [1300/1309] loss=0.627
+эпоха 30: train_loss=0.7496
+  val: mAP@50=0.6649 mAP@50-95=0.3499
+  * новый лучший (val mAP@50-95=0.3499)
+  эпоха 31 [   0/1309] loss=0.664
+  эпоха 31 [ 100/1309] loss=0.753
+  эпоха 31 [ 200/1309] loss=0.579
+  эпоха 31 [ 300/1309] loss=0.732
+  эпоха 31 [ 400/1309] loss=0.751
+  эпоха 31 [ 500/1309] loss=0.883
+  эпоха 31 [ 600/1309] loss=0.722
+  эпоха 31 [ 700/1309] loss=0.746
+  эпоха 31 [ 800/1309] loss=0.718
+  эпоха 31 [ 900/1309] loss=0.559
+  эпоха 31 [1000/1309] loss=0.586
+  эпоха 31 [1100/1309] loss=0.693
+  эпоха 31 [1200/1309] loss=0.804
+  эпоха 31 [1300/1309] loss=0.767
+эпоха 31: train_loss=0.7857
+  эпоха 32 [   0/1309] loss=0.790
+  эпоха 32 [ 100/1309] loss=0.554
+  эпоха 32 [ 200/1309] loss=0.797
+  эпоха 32 [ 300/1309] loss=0.992
+  эпоха 32 [ 400/1309] loss=0.662
+  эпоха 32 [ 500/1309] loss=0.822
+  эпоха 32 [ 600/1309] loss=0.808
+  эпоха 32 [ 700/1309] loss=0.604
+  эпоха 32 [ 800/1309] loss=0.594
+  эпоха 32 [ 900/1309] loss=0.760
+  эпоха 32 [1000/1309] loss=0.797
+  эпоха 32 [1100/1309] loss=0.812
+  эпоха 32 [1200/1309] loss=0.659
+  эпоха 32 [1300/1309] loss=0.606
+эпоха 32: train_loss=0.7749
+  эпоха 33 [   0/1309] loss=0.745
+  эпоха 33 [ 100/1309] loss=0.963
+  эпоха 33 [ 200/1309] loss=0.396
+  эпоха 33 [ 300/1309] loss=0.582
+  эпоха 33 [ 400/1309] loss=0.485
+  эпоха 33 [ 500/1309] loss=0.453
+  эпоха 33 [ 600/1309] loss=0.835
+  эпоха 33 [ 700/1309] loss=0.723
+  эпоха 33 [ 800/1309] loss=0.724
+  эпоха 33 [ 900/1309] loss=0.812
+  эпоха 33 [1000/1309] loss=0.632
+  эпоха 33 [1100/1309] loss=0.520
+  эпоха 33 [1200/1309] loss=0.481
+  эпоха 33 [1300/1309] loss=0.755
+эпоха 33: train_loss=0.6246
+  эпоха 34 [   0/1309] loss=0.398
+  эпоха 34 [ 100/1309] loss=0.668
+  эпоха 34 [ 200/1309] loss=0.930
+  эпоха 34 [ 300/1309] loss=0.437
+  эпоха 34 [ 400/1309] loss=0.714
+  эпоха 34 [ 500/1309] loss=0.696
+  эпоха 34 [ 600/1309] loss=0.667
+  эпоха 34 [ 700/1309] loss=0.427
+  эпоха 34 [ 800/1309] loss=0.576
+  эпоха 34 [ 900/1309] loss=0.677
+  эпоха 34 [1000/1309] loss=0.516
+  эпоха 34 [1100/1309] loss=0.495
+  эпоха 34 [1200/1309] loss=0.712
+  эпоха 34 [1300/1309] loss=0.506
+эпоха 34: train_loss=0.5858
+  эпоха 35 [   0/1309] loss=0.530
+  эпоха 35 [ 100/1309] loss=0.453
+  эпоха 35 [ 200/1309] loss=0.505
+  эпоха 35 [ 300/1309] loss=0.937
+  эпоха 35 [ 400/1309] loss=0.750
+  эпоха 35 [ 500/1309] loss=0.829
+  эпоха 35 [ 600/1309] loss=0.642
+  эпоха 35 [ 700/1309] loss=0.542
+  эпоха 35 [ 800/1309] loss=0.405
+  эпоха 35 [ 900/1309] loss=0.421
+  эпоха 35 [1000/1309] loss=0.477
+  эпоха 35 [1100/1309] loss=0.577
+  эпоха 35 [1200/1309] loss=0.592
+  эпоха 35 [1300/1309] loss=0.653
+эпоха 35: train_loss=0.5701
+  val: mAP@50=0.7985 mAP@50-95=0.4997
+  * новый лучший (val mAP@50-95=0.4997)
+  эпоха 36 [   0/1309] loss=0.567
+  эпоха 36 [ 100/1309] loss=0.447
+  эпоха 36 [ 200/1309] loss=0.598
+  эпоха 36 [ 300/1309] loss=0.690
+  эпоха 36 [ 400/1309] loss=0.537
+  эпоха 36 [ 500/1309] loss=0.423
+  эпоха 36 [ 600/1309] loss=0.526
+  эпоха 36 [ 700/1309] loss=0.666
+  эпоха 36 [ 800/1309] loss=0.577
+  эпоха 36 [ 900/1309] loss=0.650
+  эпоха 36 [1000/1309] loss=0.583
+  эпоха 36 [1100/1309] loss=0.716
+  эпоха 36 [1200/1309] loss=0.363
+  эпоха 36 [1300/1309] loss=0.373
+эпоха 36: train_loss=0.5557
+  эпоха 37 [   0/1309] loss=0.503
+  эпоха 37 [ 100/1309] loss=0.557
+  эпоха 37 [ 200/1309] loss=0.416
+  эпоха 37 [ 300/1309] loss=0.453
+  эпоха 37 [ 400/1309] loss=0.493
+  эпоха 37 [ 500/1309] loss=0.713
+  эпоха 37 [ 600/1309] loss=0.589
+  эпоха 37 [ 700/1309] loss=0.522
+  эпоха 37 [ 800/1309] loss=0.520
+  эпоха 37 [ 900/1309] loss=0.637
+  эпоха 37 [1000/1309] loss=0.397
+  эпоха 37 [1100/1309] loss=0.490
+  эпоха 37 [1200/1309] loss=0.612
+  эпоха 37 [1300/1309] loss=0.447
+эпоха 37: train_loss=0.5427
+  эпоха 38 [   0/1309] loss=0.542
+  эпоха 38 [ 100/1309] loss=0.469
+  эпоха 38 [ 200/1309] loss=0.265
+  эпоха 38 [ 300/1309] loss=0.356
+  эпоха 38 [ 400/1309] loss=0.361
+  эпоха 38 [ 500/1309] loss=0.688
+  эпоха 38 [ 600/1309] loss=0.645
+  эпоха 38 [ 700/1309] loss=0.525
+  эпоха 38 [ 800/1309] loss=0.449
+  эпоха 38 [ 900/1309] loss=0.381
+  эпоха 38 [1000/1309] loss=0.601
+  эпоха 38 [1100/1309] loss=0.583
+  эпоха 38 [1200/1309] loss=0.466
+  эпоха 38 [1300/1309] loss=0.544
+эпоха 38: train_loss=0.5348
+  эпоха 39 [   0/1309] loss=0.493
+  эпоха 39 [ 100/1309] loss=0.340
+  эпоха 39 [ 200/1309] loss=0.613
+  эпоха 39 [ 300/1309] loss=0.515
+  эпоха 39 [ 400/1309] loss=0.382
+  эпоха 39 [ 500/1309] loss=0.782
+  эпоха 39 [ 600/1309] loss=0.416
+  эпоха 39 [ 700/1309] loss=0.487
+  эпоха 39 [ 800/1309] loss=0.469
+  эпоха 39 [ 900/1309] loss=0.621
+  эпоха 39 [1000/1309] loss=0.628
+  эпоха 39 [1100/1309] loss=0.765
+  эпоха 39 [1200/1309] loss=0.581
+  эпоха 39 [1300/1309] loss=0.471
+эпоха 39: train_loss=0.5271
+  эпоха 40 [   0/1309] loss=0.445
+  эпоха 40 [ 100/1309] loss=0.413
+  эпоха 40 [ 200/1309] loss=0.361
+  эпоха 40 [ 300/1309] loss=0.439
+  эпоха 40 [ 400/1309] loss=0.741
+  эпоха 40 [ 500/1309] loss=0.523
+  эпоха 40 [ 600/1309] loss=0.373
+  эпоха 40 [ 700/1309] loss=0.299
+  эпоха 40 [ 800/1309] loss=0.468
+  эпоха 40 [ 900/1309] loss=0.410
+  эпоха 40 [1000/1309] loss=0.601
+  эпоха 40 [1100/1309] loss=0.390
+  эпоха 40 [1200/1309] loss=0.595
+  эпоха 40 [1300/1309] loss=0.499
+эпоха 40: train_loss=0.5200
+  val: mAP@50=0.8288 mAP@50-95=0.5354
+  * новый лучший (val mAP@50-95=0.5354)
+
+== Оценка лучшей модели на test ==
+
+== Итоговые метрики (test) ==
+  mAP50       : 0.7828
+  mAP50-95    : 0.5087
+  precision   : 0.4418
+  recall      : 0.878
+  f1          : 0.5878
+  mAP_small   : 0.4454
+  mAP_medium  : 0.5052
+  mAP_large   : 0.615
+  время обучения: 311.4 мин (40 эпох)
+  параметров: 41.5 M
+metrics -> results/metrics/detr.json
+saved: results/plots/detr_curves.pdf (+ .png)

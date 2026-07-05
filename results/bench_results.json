@@ -1,0 +1,21 @@
+{
+  "device": "AMD Radeon 8060S (gfx1151, Strix Halo)",
+  "torch": "2.10.0+rocm7.2.4",
+  "note": "Измерено 2026-07-01. resnet50/detectors — синтетика, train step, AMP где указано.",
+  "resnet50": {
+    "fp32_bs64": 104.9,
+    "amp_bs64": 250.2,
+    "amp_bs256": 237.6
+  },
+  "detectors": [
+    {"name": "SSDlite320-MNv3",      "img_s": 140.0, "img_size": 320, "batch": 16},
+    {"name": "RetinaNet-R50-FPN",    "img_s": 14.5,  "img_size": 640, "batch": 8},
+    {"name": "Faster R-CNN-R50-FPN", "img_s": 12.3,  "img_size": 640, "batch": 8}
+  ],
+  "yolov8s": {
+    "inference_ms_per_img": 2.8,
+    "train_it_s_after_warmup": "10-14",
+    "first_iter_s": 28.1,
+    "note": "coco8 слишком мал для чистого train img/s; первая итерация — тюнинг MIOpen"
+  }
+}

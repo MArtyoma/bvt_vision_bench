@@ -1,0 +1,2 @@
+usage: train.py [-h] --model MODEL [--epochs EPOCHS] [--batch BATCH] [--lr LR] [--val-interval VAL_INTERVAL]
+train.py: error: argument --epochs: expected one argument

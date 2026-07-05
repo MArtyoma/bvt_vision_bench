@@ -1,0 +1,84 @@
+{
+  "model": "detr",
+  "framework": "huggingface",
+  "pretrained": "COCO",
+  "epochs": 40,
+  "img_size": 800,
+  "batch": 4,
+  "params_M": 41.5,
+  "train_time_s": 18686.0,
+  "train_time_min": 311.4,
+  "metrics": {
+    "mAP50": 0.7828,
+    "mAP50-95": 0.5087,
+    "precision": 0.4418,
+    "recall": 0.878,
+    "f1": 0.5878,
+    "mAP_small": 0.4454,
+    "mAP_medium": 0.5052,
+    "mAP_large": 0.615
+  },
+  "per_class": {
+    "Car": {
+      "mAP50": 0.935,
+      "mAP50-95": 0.6919,
+      "precision": 0.5785,
+      "recall": 0.9587
+    },
+    "Van": {
+      "mAP50": 0.8532,
+      "mAP50-95": 0.5924,
+      "precision": 0.6163,
+      "recall": 0.8963
+    },
+    "Truck": {
+      "mAP50": 0.8949,
+      "mAP50-95": 0.6833,
+      "precision": 0.685,
+      "recall": 0.9133
+    },
+    "Pedestrian": {
+      "mAP50": 0.7422,
+      "mAP50-95": 0.3918,
+      "precision": 0.3368,
+      "recall": 0.8292
+    },
+    "Person_sitting": {
+      "mAP50": 0.5093,
+      "mAP50-95": 0.2595,
+      "precision": 0.1842,
+      "recall": 0.84
+    },
+    "Cyclist": {
+      "mAP50": 0.7641,
+      "mAP50-95": 0.4459,
+      "precision": 0.392,
+      "recall": 0.8402
+    },
+    "Tram": {
+      "mAP50": 0.8333,
+      "mAP50-95": 0.5827,
+      "precision": 0.4085,
+      "recall": 0.8933
+    },
+    "Misc": {
+      "mAP50": 0.7303,
+      "mAP50-95": 0.4222,
+      "precision": 0.3333,
+      "recall": 0.8529
+    }
+  },
+  "eval": "unified (TorchMetrics, единый расчёт для всех моделей)",
+  "note": "DETR медленно сходится; при коротком fine-tune результат может недооценивать модель (ср. Deformable DETR).",
+  "speed": {
+    "latency_ms_mean": 34.13,
+    "latency_ms_median": 32.94,
+    "latency_ms_std": 16.76,
+    "fps": 29.3,
+    "n": 200,
+    "imgsz": 800,
+    "precision": "fp16",
+    "batch": 1,
+    "gpu": "Radeon 8060S Graphics"
+  }
+}

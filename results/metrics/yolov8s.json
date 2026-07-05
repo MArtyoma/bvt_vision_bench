@@ -1,0 +1,83 @@
+{
+  "model": "yolov8s",
+  "framework": "ultralytics",
+  "pretrained": "COCO",
+  "epochs": 50,
+  "img_size": 640,
+  "batch": 32,
+  "params_M": 11.13,
+  "train_time_s": 4980.8,
+  "train_time_min": 83.0,
+  "metrics": {
+    "mAP50": 0.9131,
+    "mAP50-95": 0.6852,
+    "precision": 0.8452,
+    "recall": 0.891,
+    "f1": 0.8675,
+    "mAP_small": 0.5816,
+    "mAP_medium": 0.6855,
+    "mAP_large": 0.7492
+  },
+  "per_class": {
+    "Car": {
+      "mAP50": 0.9706,
+      "mAP50-95": 0.8114,
+      "precision": 0.9023,
+      "recall": 0.9534
+    },
+    "Van": {
+      "mAP50": 0.9612,
+      "mAP50-95": 0.7814,
+      "precision": 0.91,
+      "recall": 0.9235
+    },
+    "Truck": {
+      "mAP50": 0.9877,
+      "mAP50-95": 0.8296,
+      "precision": 0.9733,
+      "recall": 0.9733
+    },
+    "Pedestrian": {
+      "mAP50": 0.8287,
+      "mAP50-95": 0.4884,
+      "precision": 0.7824,
+      "recall": 0.8005
+    },
+    "Person_sitting": {
+      "mAP50": 0.7615,
+      "mAP50-95": 0.4551,
+      "precision": 0.6429,
+      "recall": 0.72
+    },
+    "Cyclist": {
+      "mAP50": 0.8968,
+      "mAP50-95": 0.6307,
+      "precision": 0.8045,
+      "recall": 0.877
+    },
+    "Tram": {
+      "mAP50": 0.9589,
+      "mAP50-95": 0.7812,
+      "precision": 0.8765,
+      "recall": 0.9467
+    },
+    "Misc": {
+      "mAP50": 0.9394,
+      "mAP50-95": 0.7035,
+      "precision": 0.8699,
+      "recall": 0.9338
+    }
+  },
+  "eval": "unified (TorchMetrics, единый расчёт для всех моделей)",
+  "speed": {
+    "latency_ms_mean": 2.7,
+    "latency_ms_median": 2.67,
+    "latency_ms_std": 0.17,
+    "fps": 370.3,
+    "n": 200,
+    "imgsz": 640,
+    "precision": "fp16",
+    "batch": 1,
+    "gpu": "Radeon 8060S Graphics"
+  }
+}
